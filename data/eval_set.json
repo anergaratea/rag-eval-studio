@@ -1,0 +1,17 @@
+[
+  {
+    "question": "How does the KPI pipeline help with client follow-up?",
+    "expected_answer": "It generates and visualizes service KPIs automatically to support tracking and client follow-up.",
+    "evidence_doc": "kpi_monitoring"
+  },
+  {
+    "question": "What is the purpose of the benchmarking workflow?",
+    "expected_answer": "It compares generative AI configurations to identify the best setup for a use case.",
+    "evidence_doc": "benchmarking"
+  },
+  {
+    "question": "Why is the invoice pipeline relevant for operations teams?",
+    "expected_answer": "It automates extraction and classification to remove manual processing bottlenecks.",
+    "evidence_doc": "document_ai"
+  }
+]
